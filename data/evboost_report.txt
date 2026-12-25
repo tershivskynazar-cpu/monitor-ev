@@ -1,61 +1,61 @@
 ==============================================================================
 EVBOOST — ДЕТАЛЬНА СТАТИСТИКА
 ==============================================================================
-Період: 2026-08-26 22:27:26  →  2026-12-25 09:54:26
-Знімків у CSV: 12852
+Період: 2026-08-26 22:27:26  →  2026-12-25 14:40:48
+Знімків у CSV: 12864
 Інтервал збору: 5 хв
 
 ------------------------------------------------------------------------------
 Ралівка (ID 12095)
 ------------------------------------------------------------------------------
-CCS2: FREE  40.1% ( 35.83 h) | CHARGING  20.0% ( 17.83 h) | OTHER  39.9% ( 35.58 h) | online  98.7%
-    samples=1071, power examples from raw CSV, avg SOC=50.9%
-Chademo: FREE  40.1% ( 35.83 h) | CHARGING  21.1% ( 18.83 h) | OTHER  38.7% ( 34.58 h) | online  98.7%
-    samples=1071, power examples from raw CSV, avg SOC=51.8%
-GBT DC: FREE  41.1% ( 36.67 h) | CHARGING  21.6% ( 19.25 h) | OTHER  37.3% ( 33.33 h) | online  98.7%
-    samples=1071, power examples from raw CSV, avg SOC=51.9%
-Type2: FREE  42.0% ( 37.50 h) | CHARGING  21.1% ( 18.83 h) | OTHER  36.9% ( 32.92 h) | online  98.7%
-    samples=1071, power examples from raw CSV, avg SOC=51.9%
+CCS2: FREE  40.1% ( 35.83 h) | CHARGING  20.1% ( 17.92 h) | OTHER  39.8% ( 35.58 h) | online  98.7%
+    samples=1072, power examples from raw CSV, avg SOC=50.9%
+Chademo: FREE  40.1% ( 35.83 h) | CHARGING  21.1% ( 18.83 h) | OTHER  38.8% ( 34.67 h) | online  98.7%
+    samples=1072, power examples from raw CSV, avg SOC=51.8%
+GBT DC: FREE  41.1% ( 36.75 h) | CHARGING  21.5% ( 19.25 h) | OTHER  37.3% ( 33.33 h) | online  98.7%
+    samples=1072, power examples from raw CSV, avg SOC=51.9%
+Type2: FREE  42.1% ( 37.58 h) | CHARGING  21.1% ( 18.83 h) | OTHER  36.8% ( 32.92 h) | online  98.7%
+    samples=1072, power examples from raw CSV, avg SOC=51.9%
 
 Поточний останній відомий стан:
-    Chademo: FINISHING (80 kW), SOC=15
-    CCS2: FINISHING (120 kW), SOC=56
-    GBT DC: CHARGING (80 kW), SOC=
+    Chademo: OTHER/OFFLINE (80 kW), SOC=
+    CCS2: CHARGING (120 kW), SOC=
+    GBT DC: FREE (80 kW), SOC=
     Type2: FREE (22 kW), SOC=
 ------------------------------------------------------------------------------
 Турка (ID 30663)
 ------------------------------------------------------------------------------
-CCS2: FREE  37.8% ( 33.75 h) | CHARGING  20.6% ( 18.42 h) | OTHER  41.5% ( 37.08 h) | online  90.2%
-    samples=1071, power examples from raw CSV, avg SOC=52.3%
-Chademo: FREE  41.2% ( 36.75 h) | CHARGING  21.5% ( 19.17 h) | OTHER  37.3% ( 33.33 h) | online  90.2%
-    samples=1071, power examples from raw CSV, avg SOC=51.6%
-Type1: FREE  30.1% ( 26.83 h) | CHARGING  21.0% ( 18.75 h) | OTHER  48.9% ( 43.67 h) | online  90.2%
-    samples=1071, power examples from raw CSV, avg SOC=53.8%
-Type2: FREE  28.2% ( 25.17 h) | CHARGING  20.3% ( 18.08 h) | OTHER  51.5% ( 46.00 h) | online  90.2%
-    samples=1071, power examples from raw CSV, avg SOC=56.1%
+CCS2: FREE  37.8% ( 33.75 h) | CHARGING  20.6% ( 18.42 h) | OTHER  41.6% ( 37.17 h) | online  90.2%
+    samples=1072, power examples from raw CSV, avg SOC=52.3%
+Chademo: FREE  41.1% ( 36.75 h) | CHARGING  21.5% ( 19.17 h) | OTHER  37.4% ( 33.42 h) | online  90.2%
+    samples=1072, power examples from raw CSV, avg SOC=51.6%
+Type1: FREE  30.1% ( 26.92 h) | CHARGING  21.0% ( 18.75 h) | OTHER  48.9% ( 43.67 h) | online  90.2%
+    samples=1072, power examples from raw CSV, avg SOC=53.8%
+Type2: FREE  28.3% ( 25.25 h) | CHARGING  20.2% ( 18.08 h) | OTHER  51.5% ( 46.00 h) | online  90.2%
+    samples=1072, power examples from raw CSV, avg SOC=56.1%
 
 Поточний останній відомий стан:
-    Chademo: CHARGING (40 kW), SOC=
-    CCS2: CHARGING (40 kW), SOC=
-    Type2: FINISHING (22 kW), SOC=38
+    Chademo: FINISHING (40 kW), SOC=61
+    CCS2: FINISHING (40 kW), SOC=90
+    Type2: FREE (22 kW), SOC=
     Type1: FREE (7 kW), SOC=
 ------------------------------------------------------------------------------
 Дрогобич (ID 12015)
 ------------------------------------------------------------------------------
-CCS2: FREE  42.1% ( 37.58 h) | CHARGING  21.6% ( 19.25 h) | OTHER  36.3% ( 32.42 h) | online  97.8%
-    samples=1071, power examples from raw CSV, avg SOC=52.7%
-Chademo: FREE  39.9% ( 35.58 h) | CHARGING  21.7% ( 19.33 h) | OTHER  38.5% ( 34.33 h) | online  97.8%
-    samples=1071, power examples from raw CSV, avg SOC=53.0%
-GBT DC: FREE  41.4% ( 36.92 h) | CHARGING  20.3% ( 18.08 h) | OTHER  38.4% ( 34.25 h) | online  97.8%
-    samples=1071, power examples from raw CSV, avg SOC=52.9%
-Type2: FREE  41.1% ( 36.67 h) | CHARGING  21.3% ( 19.00 h) | OTHER  37.6% ( 33.58 h) | online  97.8%
-    samples=1071, power examples from raw CSV, avg SOC=50.8%
+CCS2: FREE  42.2% ( 37.67 h) | CHARGING  21.5% ( 19.25 h) | OTHER  36.3% ( 32.42 h) | online  97.8%
+    samples=1072, power examples from raw CSV, avg SOC=52.7%
+Chademo: FREE  39.9% ( 35.67 h) | CHARGING  21.6% ( 19.33 h) | OTHER  38.4% ( 34.33 h) | online  97.8%
+    samples=1072, power examples from raw CSV, avg SOC=53.0%
+GBT DC: FREE  41.3% ( 36.92 h) | CHARGING  20.2% ( 18.08 h) | OTHER  38.4% ( 34.33 h) | online  97.8%
+    samples=1072, power examples from raw CSV, avg SOC=53.0%
+Type2: FREE  41.0% ( 36.67 h) | CHARGING  21.4% ( 19.08 h) | OTHER  37.6% ( 33.58 h) | online  97.8%
+    samples=1072, power examples from raw CSV, avg SOC=50.8%
 
 Поточний останній відомий стан:
-    Chademo: CHARGING (80 kW), SOC=
-    CCS2: FINISHING (80 kW), SOC=68
-    GBT DC: FREE (80 kW), SOC=
-    Type2: FINISHING (22 kW), SOC=55
+    Chademo: FREE (80 kW), SOC=
+    CCS2: FREE (80 kW), SOC=
+    GBT DC: FINISHING (80 kW), SOC=84
+    Type2: CHARGING (22 kW), SOC=
 
 ------------------------------------------------------------------------------
 ВАЖЛИВО
